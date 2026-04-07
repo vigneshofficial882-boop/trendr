@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/trendr/static/css/main.5aa5b31e.css",
+    "main.js": "/trendr/static/js/main.dc37f346.js",
+    "index.html": "/trendr/index.html",
+    "main.5aa5b31e.css.map": "/trendr/static/css/main.5aa5b31e.css.map",
+    "main.dc37f346.js.map": "/trendr/static/js/main.dc37f346.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5aa5b31e.css",
+    "static/js/main.dc37f346.js"
+  ]
+}
